@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Бекзат — мобилограф портфолиосы</title>
+<meta name="claude:search" content="Мобилограф Бекзаттың портфолио сайты, фотосы мен байланыс нөмірі бар: вертикаль Reels монтаждары мен Claude арқылы жасалған моушн-анимациялар телефон жақтауларында ойнайды. Қараңғы фон, сарғыш жарқыл, жұмыстарды сүзгілеу, видеоны дыбыспен ашу және Instagram арқылы байланысу. Mobilographer portfolio, showreel, video editor website.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0a0c11;--bg2:#11141c;--ink:#f3f1ec;--mute:#9aa0ad;--acc:#ff8a1f;--acc2:#ffb35c;--blue:#4767ff;--line:#ffffff14}
+:root[data-theme=light]{color-scheme:light;--bg:#f6f3ee;--bg2:#ece7df;--ink:#14161c;--mute:#5d6270;--line:#00000014}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Montserrat,Inter,sans-serif;line-height:1.05;margin:0}
+a{color:inherit}
+img,video{display:block}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+
+/* nav */
+nav{position:fixed;inset:0 0 auto;z-index:20;transition:background .3s,backdrop-filter .3s}
+nav.on{background:color-mix(in srgb,var(--bg) 78%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:24px;height:64px}
+.logo{font:900 20px Montserrat;text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo i{width:12px;height:12px;border-radius:50%;background:var(--acc);box-shadow:0 0 16px var(--acc);animation:pulse 2s infinite}
+nav ul{display:flex;gap:22px;list-style:none;margin:0 0 0 auto;padding:0}
+nav ul a{text-decoration:none;color:var(--mute);font-weight:500;font-size:15px}
+nav ul a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 24px;border-radius:999px;font:700 15px Montserrat;text-decoration:none;border:0;cursor:pointer;transition:transform .2s,box-shadow .2s}
+.btn.main{background:var(--acc);color:#140a00;box-shadow:0 0 0 0 #ff8a1f66}
+.btn.main:hover{transform:translateY(-2px);box-shadow:0 10px 40px -6px #ff8a1faa}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+.btn.ghost:hover{border-color:var(--acc)}
+.btn:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--acc2);outline-offset:3px}
+@media(max-width:720px){nav ul{display:none}nav .btn{margin-left:auto}}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:grid;align-items:center;padding:96px 0 40px;overflow:hidden;isolation:isolate}
+.hero::before{content:"";position:absolute;inset:0;z-index:-2;background:
+ radial-gradient(60% 50% at 72% 55%,#ff8a1f30,transparent 70%),
+ radial-gradient(40% 40% at 10% 20%,#4767ff22,transparent 70%)}
+.grid-bg{position:absolute;inset:0;z-index:-1;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:64px 64px;mask-image:radial-gradient(70% 60% at 60% 50%,#000,transparent)}
+.glow{position:absolute;width:420px;height:420px;border-radius:50%;background:radial-gradient(#ff8a1f40,transparent 65%);pointer-events:none;z-index:-1;translate:-50% -50%;left:var(--mx,70%);top:var(--my,50%);transition:left .25s ease-out,top .25s ease-out}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:40px;align-items:center}
+.kicker{display:inline-flex;align-items:center;gap:10px;padding:8px 16px;border-radius:999px;background:var(--bg2);border:1px solid var(--line);font-size:14px;color:var(--mute)}
+.kicker b{color:var(--acc);font-weight:600}
+.kicker img{width:28px;height:28px;border-radius:50%;object-fit:cover;margin-left:-8px;border:2px solid var(--acc)}
+.me{position:relative;width:132px;height:132px;margin-bottom:28px}
+.me img{width:100%;height:100%;border-radius:50%;object-fit:cover;border:4px solid #140a00;position:relative}
+.me::before{content:"";position:absolute;inset:-10px;border-radius:50%;background:conic-gradient(from var(--a,0deg),#140a00,#fff4,#140a00 60%);animation:spin 5s linear infinite}
+.me span{position:absolute;right:-6px;bottom:6px;padding:4px 10px;border-radius:999px;background:#140a00;color:#ffb35c;font:700 12px Montserrat;white-space:nowrap}
+.links{display:grid;gap:14px}
+.hero h1{font-size:clamp(52px,8.5vw,112px);font-weight:900;letter-spacing:-.03em;margin:22px 0 10px}
+.hero h1 span{display:inline-block;opacity:0;transform:translateY(60%) rotate(6deg);animation:up .9s cubic-bezier(.2,.8,.2,1) forwards}
+.role{font:700 clamp(20px,2.6vw,30px) Montserrat;color:var(--acc2);min-height:1.3em}
+.role .cur{display:inline-block;width:3px;height:1em;background:var(--acc);vertical-align:-3px;margin-left:4px;animation:blink 1s steps(1) infinite}
+.lead{color:var(--mute);font-size:17px;max-width:520px;margin:18px 0 30px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+
+.stage{position:relative;height:min(78svh,680px);perspective:1400px}
+.phone{position:absolute;top:50%;left:50%;width:clamp(150px,17vw,232px);aspect-ratio:9/19.3;border-radius:34px;padding:9px;background:linear-gradient(145deg,#2a2e38,#0d0f14);box-shadow:0 40px 80px -20px #000c,inset 0 0 0 1.5px #ffffff22;transform-style:preserve-3d;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.phone::after{content:"";position:absolute;top:16px;left:50%;width:30%;height:16px;border-radius:12px;background:#000;translate:-50% 0;z-index:2}
+.phone video{width:100%;height:100%;object-fit:cover;border-radius:26px;background:#000}
+.phone.p1{transform:translate(-125%,-46%) rotate(-10deg) rotateY(18deg);animation:float 7s ease-in-out infinite}
+.phone.p2{transform:translate(-50%,-52%) scale(1.12);z-index:2;animation:float 6s ease-in-out infinite -2s}
+.phone.p3{transform:translate(25%,-46%) rotate(10deg) rotateY(-18deg);animation:float 8s ease-in-out infinite -4s}
+.phone.p2::before{content:"";position:absolute;inset:-30px;border-radius:60px;z-index:-1;background:conic-gradient(from var(--a,0deg),#ff8a1f00,#ff8a1f,#ffb35c,#ff8a1f00 40%);filter:blur(28px);opacity:.75;animation:spin 6s linear infinite}
+.chip{position:absolute;z-index:3;padding:10px 16px;border-radius:14px;background:color-mix(in srgb,var(--bg2) 85%,transparent);backdrop-filter:blur(10px);border:1px solid var(--line);font:700 14px Montserrat;display:flex;gap:8px;align-items:center;box-shadow:0 20px 40px -20px #000}
+.chip i{width:8px;height:8px;border-radius:50%;background:var(--acc)}
+.chip.c1{top:12%;left:2%;animation:float 5s ease-in-out infinite}
+.chip.c2{bottom:14%;right:0;animation:float 6s ease-in-out infinite -3s}
+.chip.c2 i{background:var(--blue)}
+@media(max-width:860px){
+ .hero .wrap{grid-template-columns:1fr}
+ .stage{height:520px;order:2}
+ .phone{width:min(36vw,200px)}
+ .phone.p1{transform:translate(-118%,-46%) rotate(-9deg)}
+ .phone.p3{transform:translate(18%,-46%) rotate(9deg)}
+}
+
+/* marquee */
+.marq{border-block:1px solid var(--line);background:var(--bg2);overflow:hidden;padding:18px 0}
+.marq div{display:flex;gap:48px;width:max-content;animation:marq 32s linear infinite;font:800 clamp(22px,3vw,34px) Montserrat;white-space:nowrap}
+.marq span:nth-child(odd){color:transparent;-webkit-text-stroke:1.2px var(--mute)}
+.marq em{font-style:normal;color:var(--acc)}
+
+/* sections */
+section{padding:110px 0}
+.head{display:flex;flex-wrap:wrap;gap:24px;align-items:end;justify-content:space-between;margin-bottom:44px}
+.head h2{font-size:clamp(34px,5vw,56px);font-weight:900;letter-spacing:-.02em;max-width:720px}
+.head p{color:var(--mute);max-width:420px;margin:12px 0 0}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;background:var(--bg2);padding:6px;border-radius:999px;border:1px solid var(--line)}
+.tabs button{min-height:44px;padding:0 20px;border-radius:999px;border:0;background:transparent;color:var(--mute);font:700 14px Montserrat;cursor:pointer;transition:.25s}
+.tabs button[aria-pressed=true]{background:var(--acc);color:#140a00}
+
+.works{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+@media(max-width:960px){.works{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.works{grid-template-columns:minmax(0,1fr)}}
+.card{position:relative;border-radius:28px;background:var(--bg2);border:1px solid var(--line);padding:16px 16px 20px;cursor:pointer;transition:transform .45s cubic-bezier(.2,.8,.2,1),border-color .3s,box-shadow .45s;transform-style:preserve-3d}
+.card:hover{border-color:#ff8a1f66;box-shadow:0 30px 70px -30px #ff8a1f66}
+.card.hide{display:none}
+.screen{position:relative;aspect-ratio:9/16;border-radius:18px;overflow:hidden;background:#000}
+.screen video,.screen img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.screen img{transition:opacity .4s}
+.card.playing .screen img{opacity:0}
+.play{position:absolute;inset:auto 14px 14px auto;width:56px;height:56px;border-radius:50%;background:var(--acc);display:grid;place-items:center;transition:transform .3s;box-shadow:0 10px 30px -6px #000}
+.play svg{width:20px;margin-left:3px}
+.card:hover .play{transform:scale(1.12)}
+.tag{position:absolute;top:14px;left:14px;padding:6px 12px;border-radius:999px;background:#000a;backdrop-filter:blur(8px);color:#fff;font:700 12px Montserrat}
+.tag.ai{background:#4767ffcc}
+.card h3{font-size:19px;font-weight:800;margin:18px 4px 6px}
+.card p{color:var(--mute);margin:0 4px;font-size:15px}
+.card ul{display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:0;margin:14px 4px 0}
+.card li{font-size:13px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);color:var(--mute)}
+
+/* services */
+.serv{background:var(--bg2);border-block:1px solid var(--line)}
+.sgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+@media(max-width:960px){.sgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.sgrid{grid-template-columns:minmax(0,1fr)}}
+.s{position:relative;padding:28px 24px;border-radius:24px;background:var(--bg);border:1px solid var(--line);overflow:hidden;transition:transform .35s}
+.s:hover{transform:translateY(-6px)}
+.s::before{content:"";position:absolute;width:220px;height:220px;right:-90px;top:-90px;border-radius:50%;background:radial-gradient(#ff8a1f33,transparent 70%);transition:.5s}
+.s:hover::before{scale:1.6}
+.s svg{width:44px;height:44px;color:var(--acc);margin-bottom:22px}
+.s h3{font-size:20px;font-weight:800;margin-bottom:10px}
+.s p{color:var(--mute);margin:0;font-size:15px}
+
+/* why */
+.why{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
+@media(max-width:860px){.why{grid-template-columns:1fr}}
+.why h2{font-size:clamp(34px,5vw,56px);font-weight:900;letter-spacing:-.02em}
+.why h2 em{font-style:normal;color:var(--acc)}
+.why>div>p{color:var(--mute);font-size:17px;max-width:520px}
+.steps{display:grid;gap:12px}
+.step{display:grid;grid-template-columns:52px minmax(0,1fr);gap:18px;align-items:center;padding:18px 20px;border-radius:20px;background:var(--bg2);border:1px solid var(--line)}
+.step .ic{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;background:#ff8a1f1f;color:var(--acc)}
+.step .ic svg{width:24px;height:24px}
+.step b{font:800 17px Montserrat;display:block;margin-bottom:2px}
+.step span{color:var(--mute);font-size:15px}
+.bar{height:4px;border-radius:4px;background:var(--line);margin-top:10px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--acc),var(--acc2));transition:width 1.4s cubic-bezier(.2,.8,.2,1)}
+.in .bar i{width:var(--w)}
+
+/* contact */
+.contact{position:relative;background:var(--acc);color:#140a00;overflow:hidden;padding:120px 0}
+.contact::before{content:"";position:absolute;inset:0;background:radial-gradient(50% 80% at 80% 50%,#ffd29a,transparent 70%)}
+.contact .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:40px;align-items:center}
+@media(max-width:860px){.contact .wrap{grid-template-columns:1fr}}
+.contact h2{font-size:clamp(40px,7vw,88px);font-weight:900;letter-spacing:-.03em}
+.contact p{font-size:18px;max-width:520px;margin:20px 0 0;opacity:.8}
+.ig{display:flex;align-items:center;gap:18px;padding:22px 26px;border-radius:28px;background:#140a00;color:#fff;text-decoration:none;transition:transform .3s}
+.ig:hover{transform:scale(1.03) rotate(-1deg)}
+.ig svg{width:48px;height:48px;flex:none}
+.ig small{display:block;color:#ffb35c;font-size:14px}
+.ig b{font:900 clamp(22px,3vw,30px) Montserrat;overflow-wrap:anywhere}
+.contact .note{font-size:15px;margin-top:16px;opacity:.75}
+footer{padding:28px 0;color:var(--mute);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+
+/* lightbox */
+dialog{border:0;padding:0;background:transparent;max-width:none;max-height:none;width:100%;height:100%;overflow:hidden}
+dialog::backdrop{background:#05060acc;backdrop-filter:blur(16px)}
+.lb{width:100%;height:100%;display:grid;place-items:center;padding:24px}
+.lb video{height:min(88svh,920px);max-width:100%;aspect-ratio:9/16;border-radius:24px;background:#000;box-shadow:0 40px 120px -20px #ff8a1f55}
+.x{position:fixed;top:18px;right:18px;width:48px;height:48px;border-radius:50%;border:0;background:#ffffff1f;color:#fff;font-size:26px;cursor:pointer}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(40px);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1);transition-delay:var(--d,0s)}
+.rv.in{opacity:1;transform:none}
+
+@keyframes up{to{opacity:1;transform:none}}
+@keyframes float{50%{translate:0 -14px}}
+@keyframes spin{to{--a:360deg}}
+@property --a{syntax:"<angle>";inherits:false;initial-value:0deg}
+@keyframes marq{to{transform:translateX(-50%)}}
+@keyframes blink{50%{opacity:0}}
+@keyframes pulse{50%{box-shadow:0 0 4px var(--acc)}}
+@media(prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.hero h1 span{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<nav id="nav"><div class="wrap">
+  <a class="logo" href="#top"><i></i>BEKZAT</a>
+  <ul><li><a href="#works">Жұмыстар</a></li><li><a href="#services">Қызметтер</a></li><li><a href="#process">Қалай жұмыс істеймін</a></li></ul>
+  <a class="btn main" href="#contact">Байланыс</a>
+</div></nav>
+
+<header class="hero" id="top">
+  <div class="grid-bg"></div><div class="glow" id="glow"></div>
+  <div class="wrap">
+    <div>
+      <span class="kicker"><img src="media/me.jpg" alt="Бекзат"><b>●</b> Жаңа жобаларға ашықпын</span>
+      <h1 id="name" aria-label="Бекзат">Бекзат</h1>
+      <div class="role"><span id="role">Мобилограф</span><span class="cur"></span></div>
+      <p class="lead">Бизнеске, сарапшыларға және брендтерге көрілетін Reels жасаймын: түсірілім, динамикалық монтаж, қазақша субтитр және Claude көмегімен жасалған моушн-анимациялар.</p>
+      <div class="cta">
+        <a class="btn main" href="#works">Жұмыстарды көру
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14M5 12l7 7 7-7"/></svg></a>
+        <a class="btn ghost" href="https://instagram.com/shemetaev_" target="_blank" rel="noopener">@shemetaev_</a>
+      </div>
+    </div>
+    <div class="stage" id="stage">
+      <div class="phone p1"><video src="media/m1.mp4" poster="media/m1.jpg" muted loop playsinline autoplay preload="metadata"></video></div>
+      <div class="phone p2"><video src="media/a2.mp4" poster="media/a2.jpg" muted loop playsinline autoplay preload="metadata"></video></div>
+      <div class="phone p3"><video src="media/m3.mp4" poster="media/m3.jpg" muted loop playsinline autoplay preload="metadata"></video></div>
+      <div class="chip c1"><i></i>Монтаж · субтитр</div>
+      <div class="chip c2"><i></i>Claude-анимация</div>
+    </div>
+  </div>
+</header>
+
+<div class="marq" aria-hidden="true"><div id="marq"></div></div>
+
+<section id="works"><div class="wrap">
+  <div class="head rv">
+    <div><h2>Таңдаулы жұмыстар</h2><p>Видеоны басыңыз — дыбыспен толық ашылады.</p></div>
+    <div class="tabs" role="group" aria-label="Сүзгі">
+      <button aria-pressed="true" data-f="all">Барлығы</button>
+      <button aria-pressed="false" data-f="mob">Мобилография</button>
+      <button aria-pressed="false" data-f="ai">Claude-анимация</button>
+    </div>
+  </div>
+  <div class="works" id="grid"></div>
+</div></section>
+
+<section class="serv" id="services"><div class="wrap">
+  <div class="head rv"><div><h2>Не істей аламын</h2><p>Идеядан бастап дайын Reels-ке дейін — бәрін бір қолдан.</p></div></div>
+  <div class="sgrid" id="sgrid"></div>
+</div></section>
+
+<section id="process"><div class="wrap why">
+  <div class="rv">
+    <h2>Видео <em>көрілу</em> үшін жасалады</h2>
+    <p>Әр Reels алғашқы секундтан ұстап тұратындай құрастырылады: күшті ілгек, жылдам қарқын, сөзбе-сөз жанатын субтитр және соңында нақты әрекетке шақыру.</p>
+  </div>
+  <div class="steps" id="steps"></div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <div class="rv">
+    <div class="me"><img src="media/me.jpg" alt="Бекзат" loading="lazy"><span>Бекзат</span></div>
+    <h2>Жобаңызды бірге жасайық</h2>
+    <p>Бизнесіңізге, клиникаңызға немесе жеке брендіңізге Reels керек пе? Жазыңыз — идеяны талқылап, бағаны жеке келісеміз.</p>
+  </div>
+  <div class="rv links" style="--d:.15s">
+    <a class="ig" href="https://instagram.com/shemetaev_" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#ff8a1f" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1" fill="#ff8a1f"/></svg>
+      <span><small>Instagram-ға жазыңыз</small><b>@shemetaev_</b></span>
+    </a>
+    <a class="ig" href="https://wa.me/77052973225" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#ff8a1f" stroke-width="1.8" stroke-linejoin="round"><path d="M3.5 20.5l1.3-4A8.5 8.5 0 1 1 8 19.6z"/><path d="M9 8.5c0 3.5 2.8 6.5 6.5 6.5l1-1.6-2-1-1 1a5 5 0 0 1-2.9-2.9l1-1-1-2z" fill="#ff8a1f" stroke="none"/></svg>
+      <span><small>WhatsApp · қоңырау</small><b>+7 705 297 32 25</b></span>
+    </a>
+    <div class="note">Баға жобаның көлеміне қарай жеке келісіледі.</div>
+  </div>
+</div></section>
+
+<footer><div class="wrap"><span>© 2026 Бекзат · мобилограф</span><span>Монтаж · Reels · Claude-анимация</span></div></footer>
+
+<dialog id="lb"><div class="lb"><video id="lbv" controls playsinline></video></div><button class="x" id="x" aria-label="Жабу">×</button></dialog>
+
+<script>
+{
+const works=[
+ {id:'a1',k:'ai',t:'Dala Coffee — электронды карта',d:'Кафеге арналған жеңілдік картасы туралы түсіндірме Reels.',tags:['Claude','моушн','инфографика']},
+ {id:'m1',k:'mob',t:'Дәрігер тарихы',d:'Сарапшының жолы туралы сұхбат-Reels: B-roll, архив фото, субтитр.',tags:['түсірілім','монтаж','субтитр']},
+ {id:'a2',k:'ai',t:'ИИ мейрамхана — 3D зал',d:'Камера бос үстелдерді өзі табатын жүйенің 3D-сахнасы.',tags:['Claude','3D','моушн']},
+ {id:'m2',k:'mob',t:'Педиатр: нәресте сарғаюы',d:'Медициналық сараптама Reels: графика қабаттары мен динамикалық монтаж.',tags:['түсірілім','монтаж','графика']},
+ {id:'a3',k:'ai',t:'Мейрамханаға QR-жүйе',d:'Тапсырыс, бағалау және бонус жүйесін көрсететін анимация.',tags:['Claude','UI-анимация','sfx']},
+ {id:'m3',k:'mob',t:'Педиатр кеңесі',d:'Ата-аналарға арналған кеңес: стоктық кадрлар, стикерлер, субтитр.',tags:['түсірілім','монтаж','субтитр']}
+];
+const ico={
+ cam:'<path d="M3 7h3l2-3h8l2 3h3v13H3z"/><circle cx="12" cy="13" r="4"/>',
+ cut:'<circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"/>',
+ txt:'<path d="M4 7V4h16v3M9 20h6M12 4v16"/>',
+ ai:'<path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/>',
+ idea:'<path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/>',
+ bolt:'<path d="M13 2 4 14h7l-1 8 9-12h-7z"/>',
+ send:'<path d="M22 2 11 13M22 2l-7 20-4-9-9-4z"/>'
+};
+const svg=p=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${p}</svg>`;
+const services=[
+ ['cam','Мобилография','Телефонмен кәсіби түсірілім: жарық, кадр, сарапшымен сұхбат және B-roll.'],
+ ['cut','Динамикалық монтаж','Ілгек, қарқын, ауысулар, дыбыс эффектілері — соңына дейін көрілетін монтаж.'],
+ ['txt','Қазақша субтитр','Сөзбе-сөз жанатын, ерекшеленген кілт сөздері бар анимациялық субтитр.'],
+ ['ai','Claude-анимациялар','Бизнесіңізді түсіндіретін 3D сахналар, интерфейс пен инфографика анимациясы.']
+];
+const steps=[
+ ['idea','Идея және сценарий','Аудиторияңызды ұстайтын ілгек пен құрылым ойластырамыз.',35],
+ ['cam','Түсірілім','Сізге ыңғайлы жерде телефонмен сапалы түсіреміз.',60],
+ ['bolt','Монтаж және анимация','Субтитр, графика, Claude-анимациялар қосылады.',85],
+ ['send','Дайын Reels','Жариялауға дайын 9:16 видео аласыз.',100]
+];
+const $=s=>document.querySelector(s);
+
+$('#grid').innerHTML=works.map((w,i)=>`
+ <article class="card rv" style="--d:${(i%3)*.1}s" data-k="${w.k}" data-id="${w.id}" tabindex="0" aria-label="${w.t} — ашу">
+  <div class="screen">
+   <video muted loop playsinline preload="none" data-src="media/${w.id}.mp4"></video>
+   <img src="media/${w.id}.jpg" alt="" loading="lazy">
+   <span class="tag ${w.k==='ai'?'ai':''}">${w.k==='ai'?'Claude-анимация':'Мобилография'}</span>
+   <span class="play">${svg('<path d="M7 4l13 8-13 8z" fill="#140a00" stroke="none"/>')}</span>
+  </div>
+  <h3>${w.t}</h3><p>${w.d}</p>
+  <ul>${w.tags.map(t=>`<li>${t}</li>`).join('')}</ul>
+ </article>`).join('');
+
+$('#sgrid').innerHTML=services.map((s,i)=>`<div class="s rv" style="--d:${i*.08}s">${svg(ico[s[0]])}<h3>${s[1]}</h3><p>${s[2]}</p></div>`).join('');
+$('#steps').innerHTML=steps.map((s,i)=>`<div class="step rv" style="--d:${i*.1}s"><div class="ic">${svg(ico[s[0]])}</div><div><b>${s[1]}</b><span>${s[2]}</span><div class="bar"><i style="--w:${s[3]}%"></i></div></div></div>`).join('');
+
+const words=['Мобилография','<em>✦</em>','Монтаж','<em>✦</em>','Reels','<em>✦</em>','Claude-анимация','<em>✦</em>','Субтитр','<em>✦</em>','Сценарий','<em>✦</em>'];
+const row=words.map(w=>`<span>${w}</span>`).join('');
+$('#marq').innerHTML=row+row;
+
+// name letters
+const nm=$('#name');nm.innerHTML=[...nm.textContent].map((c,i)=>`<span aria-hidden="true" style="animation-delay:${.1+i*.06}s">${c}</span>`).join('');
+
+// typing role
+const roles=['Мобилограф','Видеомонтажер','Reels жасаушы','Claude-аниматор'];
+let ri=0,ci=roles[0].length,del=true;const rl=$('#role');
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function tick(){const w=roles[ri];
+ if(del){ci--;if(ci<=0){del=false;ri=(ri+1)%roles.length}}
+ else{ci++;if(ci>=roles[ri].length){del=true;rl.textContent=roles[ri];return setTimeout(tick,1800)}}
+ rl.textContent=roles[ri].slice(0,ci);setTimeout(tick,del?45:85)}
+if(!reduce)setTimeout(tick,2200);
+
+// nav
+const nav=$('#nav');addEventListener('scroll',()=>nav.classList.toggle('on',scrollY>20),{passive:true});
+
+// glow + phone tilt
+const hero=$('.hero'),glow=$('#glow'),stage=$('#stage');
+hero.addEventListener('pointermove',e=>{const r=hero.getBoundingClientRect();glow.style.setProperty('--mx',e.clientX-r.left+'px');glow.style.setProperty('--my',e.clientY-r.top+'px');
+ if(reduce)return;const x=(e.clientX/innerWidth-.5)*10,y=(e.clientY/innerHeight-.5)*-10;stage.style.transform=`rotateY(${x}deg) rotateX(${y}deg)`});
+stage.style.transition='transform .4s ease-out';stage.style.transformStyle='preserve-3d';
+
+// reveal
+const rvObs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');rvObs.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.rv').forEach(el=>rvObs.observe(el));
+
+// autoplay cards in view
+const vidObs=new IntersectionObserver(es=>es.forEach(e=>{const c=e.target,v=c.querySelector('video');
+ if(e.isIntersecting){if(!v.src)v.src=v.dataset.src;v.play().then(()=>c.classList.add('playing')).catch(()=>{})}
+ else{v.pause()}}),{threshold:.45});
+document.querySelectorAll('.card').forEach(c=>vidObs.observe(c));
+
+// card tilt
+document.querySelectorAll('.card').forEach(c=>{
+ c.addEventListener('pointermove',e=>{if(reduce||e.pointerType!=='mouse')return;const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`rotateY(${x*8}deg) rotateX(${-y*8}deg) translateY(-6px)`});
+ c.addEventListener('pointerleave',()=>c.style.transform='');
+ const open=()=>{const lbv=$('#lbv');lbv.src=`media/${c.dataset.id}.mp4`;lbv.muted=false;$('#lb').showModal();lbv.play().catch(()=>{})};
+ c.addEventListener('click',open);c.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open()}});
+});
+
+// lightbox
+const lb=$('#lb'),lbv=$('#lbv');
+const close=()=>lb.close();
+$('#x').addEventListener('click',close);
+lb.addEventListener('click',e=>{if(e.target===lb||e.target.classList.contains('lb'))close()});
+lb.addEventListener('close',()=>{lbv.pause();lbv.removeAttribute('src');lbv.load()});
+
+// filters
+document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>{
+ document.querySelectorAll('.tabs button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+ const f=b.dataset.f;document.querySelectorAll('.card').forEach(c=>c.classList.toggle('hide',f!=='all'&&c.dataset.k!==f));
+}));
+}
+</script>
+</body>
+</html>
